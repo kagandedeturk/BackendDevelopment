@@ -1,0 +1,6 @@
+@DependencyInjectionStudy_HostAddress = http://localhost:5046
+
+GET {{DependencyInjectionStudy_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

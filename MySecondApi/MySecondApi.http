@@ -1,0 +1,6 @@
+@MySecondApi_HostAddress = http://localhost:5182
+
+GET {{MySecondApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

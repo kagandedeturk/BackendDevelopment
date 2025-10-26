@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "i2NKHjHNMC3jF79wNnZXKCpqTY0pVFCx+n6puAnwA6M=",
+  "Source": "MySecondApi",
+  "BasePath": "_content/MySecondApi",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
