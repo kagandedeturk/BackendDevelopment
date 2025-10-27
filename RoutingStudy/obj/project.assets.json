@@ -452,11 +452,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/Users/bkd/Documents/GitHub/Backend_Development/RoutingStudy/RoutingStudy.csproj",
+      "projectUniqueName": "/Users/bkd/Documents/GitHub/BackendDevelopment/RoutingStudy/RoutingStudy.csproj",
       "projectName": "RoutingStudy",
-      "projectPath": "/Users/bkd/Documents/GitHub/Backend_Development/RoutingStudy/RoutingStudy.csproj",
+      "projectPath": "/Users/bkd/Documents/GitHub/BackendDevelopment/RoutingStudy/RoutingStudy.csproj",
       "packagesPath": "/Users/bkd/.nuget/packages/",
-      "outputPath": "/Users/bkd/Documents/GitHub/Backend_Development/RoutingStudy/obj/",
+      "outputPath": "/Users/bkd/Documents/GitHub/BackendDevelopment/RoutingStudy/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/Users/bkd/.nuget/NuGet/NuGet.Config"

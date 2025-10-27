@@ -77,7 +77,7 @@ namespace RoutingStudy.Services
         }
         public Task<List<Post>> GetPosts(int pageIndex, int pageSize)
         {
-            var posts = all_posts.Skip(pageIndex * pageSize).Take(pageSize).ToList();
+            var posts = all_posts.Skip((pageIndex - 1) * pageSize).Take(pageSize).ToList();
             return Task.FromResult(posts);
         }
     }

@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("RoutingStudy")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d43b1542be71840e04c521f4b8db5ac5edcd3c1a")]
 [assembly: System.Reflection.AssemblyProductAttribute("RoutingStudy")]
 [assembly: System.Reflection.AssemblyTitleAttribute("RoutingStudy")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
