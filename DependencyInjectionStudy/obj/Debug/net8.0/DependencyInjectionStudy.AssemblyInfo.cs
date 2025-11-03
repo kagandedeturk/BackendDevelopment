@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("DependencyInjectionStudy")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b3b5e75e35ebb49f26345cb1415c352b095fdd84")]
 [assembly: System.Reflection.AssemblyProductAttribute("DependencyInjectionStudy")]
 [assembly: System.Reflection.AssemblyTitleAttribute("DependencyInjectionStudy")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

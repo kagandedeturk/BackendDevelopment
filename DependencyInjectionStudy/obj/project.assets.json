@@ -452,11 +452,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/Users/bkd/Documents/GitHub/Backend_Development/DependencyInjectionStudy/DependencyInjectionStudy.csproj",
+      "projectUniqueName": "/Users/bkd/Documents/GitHub/BackendDevelopment/DependencyInjectionStudy/DependencyInjectionStudy.csproj",
       "projectName": "DependencyInjectionStudy",
-      "projectPath": "/Users/bkd/Documents/GitHub/Backend_Development/DependencyInjectionStudy/DependencyInjectionStudy.csproj",
+      "projectPath": "/Users/bkd/Documents/GitHub/BackendDevelopment/DependencyInjectionStudy/DependencyInjectionStudy.csproj",
       "packagesPath": "/Users/bkd/.nuget/packages/",
-      "outputPath": "/Users/bkd/Documents/GitHub/Backend_Development/DependencyInjectionStudy/obj/",
+      "outputPath": "/Users/bkd/Documents/GitHub/BackendDevelopment/DependencyInjectionStudy/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/Users/bkd/.nuget/NuGet/NuGet.Config"
