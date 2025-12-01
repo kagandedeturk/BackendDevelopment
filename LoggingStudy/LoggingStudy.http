@@ -1,0 +1,6 @@
+@LoggingStudy_HostAddress = http://localhost:5139
+
+GET {{LoggingStudy_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
